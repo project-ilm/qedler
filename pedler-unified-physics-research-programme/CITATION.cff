@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "PEDLER Unified Physics Research Programme"
+version: "0.3.0"
+
+authors:
+  - family-names: Choudhary
+    given-names: Abhishek
+
+license: GPL-3.0
