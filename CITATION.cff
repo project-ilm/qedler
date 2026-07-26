@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use or discuss this research programme, please cite it as below."
+title: "QEDLER: A Deterministic Event-Hypergraph Research Programme for Quantum Mechanics, Gravity, Gauge Theory and Cosmology"
+version: "0.1.0"
+type: generic
+authors:
+  - family-names: Choudhary
+    given-names: Abhishek
+    affiliation: AyeAI
+    orcid: "https://orcid.org/0009-0002-0684-8320"
+license: CC-BY-4.0
+repository-code: "https://github.com/project-ilm/qedler"
+abstract: >-
+  QEDLER (Quantum Events Driven Learner) is the physics-facing extension of PEDLER
+  (Point Event-Driven Learner, 2001). It states that spacetime, quantum amplitude and
+  gauge structure are coarse-graining artefacts of a finite typed directed event
+  hypergraph evolved by a deterministic local rewrite algebra. It supplies the
+  axiomatisation, the reduction map to the target theorems of established physics, and
+  a status register labelling every target PROVED, ARCHITECTURE, CONJECTURE or OPEN.
+  As of v0.1 the register contains no PROVED rows. This is a research programme, not a
+  completed theory.
+references:
+  - type: generic
+    title: "PEDLER — Point Event-Driven Learner"
+    authors:
+      - family-names: Choudhary
+        given-names: Abhishek
+    doi: "10.5281/zenodo.17497559"
+    year: 2001
+# NOTE: no `doi:` key for this record until it is minted.
+# scripts/record-doi.sh inserts it, deriving the value from ops/RELEASE.json.
+# An empty or truncated DOI must never be committed — ops/verify.sh check Q4 rejects it.

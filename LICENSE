@@ -1,0 +1,21 @@
+QEDLER — Quantum Events Driven Learner
+
+Licensed under the Creative Commons Attribution 4.0 International Licence (CC BY 4.0).
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt this material for any purpose, including commercially,
+provided you give appropriate credit, provide a link to the licence, and indicate if
+changes were made.
+
+Attribution:
+  Abhishek Choudhary, AyeAI. ORCID 0009-0002-0684-8320.
+  QEDLER: A Deterministic Event-Hypergraph Research Programme, v0.1.0.
+
+The three programme posters included in this deposit are covered by the same licence.
+
+NOTE ON LICENCE SELECTION
+  cc-by-4.0 is the DEFAULT recorded in ops/RELEASE.json and has not been separately
+  ruled. To change it, edit ops/RELEASE.json only; this file and metadata/misty.json
+  are derived from that single value.
+
+© 1993–2026 Abhishek Choudhary. All rights reserved, save as granted above.

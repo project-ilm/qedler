@@ -1,0 +1,30 @@
+{
+  "repo": "project-ilm/qedler",
+  "version": "0.1.0",
+  "mint_mode": "publish",
+  "concept_doi": null,
+  "concept_doi_note": "null because this is a NEW concept. First mint uses `misty publish`. Every subsequent release MUST use `misty newversion` against the concept DOI recorded here by scripts/record-doi.sh. Publishing twice creates a split lineage that Zenodo cannot merge.",
+  "license": "cc-by-4.0",
+  "license_source": "DEFAULTED, not ruled. Change here only; LICENSE and metadata/misty.json are derived.",
+  "pypi": false,
+  "auto_publish": false,
+  "token_path": "~/Documents/zenodo_token_20260612",
+  "clearance": {
+    "require": true,
+    "tool": "spiguard",
+    "mode": "scan",
+    "key_path": "ops/.spiguard_key"
+  },
+  "deposit_files": [
+    "THESIS.md",
+    "AXIOMS.md",
+    "STATUS.md",
+    "PREDICTIONS.md",
+    "RELATED.md",
+    "POSTERS.md",
+    "README.md",
+    "posters/qedler-01-foundation-all-of-physics.png",
+    "posters/qedler-02-axiomatic-programme.png",
+    "posters/qedler-03-comprehensive-programme.png"
+  ]
+}

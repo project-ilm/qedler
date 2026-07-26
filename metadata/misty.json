@@ -1,0 +1,66 @@
+{
+  "author_verified": true,
+  "doi": null,
+  "concept_doi": null,
+  "metadata": {
+    "title": "QEDLER: A Deterministic Event-Hypergraph Research Programme for Quantum Mechanics, Gravity, Gauge Theory and Cosmology",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "version": "0.1.0",
+    "language": "eng",
+    "license": "cc-by-4.0",
+    "creators": [
+      {
+        "name": "Choudhary, Abhishek",
+        "affiliation": "AyeAI",
+        "orcid": "0009-0002-0684-8320"
+      }
+    ],
+    "keywords": [
+      "event hypergraph",
+      "deterministic rewriting",
+      "discrete spacetime",
+      "quantum gravity",
+      "emergent geometry",
+      "spectral graph theory",
+      "multiway systems",
+      "causal set",
+      "QEDLER",
+      "PEDLER"
+    ],
+    "description": "QEDLER (Quantum Events Driven Learner) is the physics-facing extension of PEDLER (Point Event-Driven Learner, November 2001; doi:10.5281/zenodo.17497559). It states that spacetime, quantum amplitude and gauge structure are coarse-graining artefacts of a finite typed directed event hypergraph evolved by a deterministic local rewrite algebra. Every valid rewrite fires; randomness is not a primitive. Twelve axioms fix the substrate. This deposit does NOT assert derivations of general relativity, quantum mechanics, gauge theory or cosmology. It supplies the axiomatisation, the reduction map that any such derivation must traverse, and a status register labelling every target theorem PROVED, ARCHITECTURE, CONJECTURE or OPEN. As of v0.1 the register contains no PROVED rows, and the four load-bearing results (confluence of the rewrite algebra, selection of a canonical hypergraph Laplacian, forced Lorentzian signature, and the Born rule) are open. Claims previously overstated are corrected in place: spectral metric reconstruction requires an injective reconstruction map under explicit hypotheses because isospectral manifolds exist, and the hypergraph Laplacian is not unique. Six falsifiable signatures are stated with their free parameters identified and deliberately unfixed. The programme is falsifiable mathematically before it is falsifiable experimentally. Deposit includes three programme posters, an axiom catalogue, the status register, the prediction register and the lineage record. Produced under Verification-Gated Human-AI Co-Development (doi:10.5281/zenodo.21264248); authorship and all irreversible acts are the human author's. Copyright (c) 1993-2026 Abhishek Choudhary. All rights reserved.",
+    "notes": "Research programme, not a completed theory. See STATUS.md for the per-target status register. Copyright (c) 1993-2026 Abhishek Choudhary. All rights reserved.",
+    "related_identifiers": [
+      {
+        "identifier": "10.5281/zenodo.17497559",
+        "relation": "isDerivedFrom",
+        "resource_type": "publication",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.21264248",
+        "relation": "references",
+        "resource_type": "publication",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.21397274",
+        "relation": "references",
+        "resource_type": "publication",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.21402745",
+        "relation": "references",
+        "resource_type": "software",
+        "scheme": "doi"
+      },
+      {
+        "identifier": "10.5281/zenodo.20719388",
+        "relation": "references",
+        "resource_type": "software",
+        "scheme": "doi"
+      }
+    ]
+  }
+}
