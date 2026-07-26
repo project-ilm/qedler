@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "PEDLER: A Deterministic Event–Hypergraph Foundation for All of Physics"
+version: "0.1.0"
+
+authors:
+  - family-names: Choudhary
+    given-names: Abhishek
+
+license: GPL-3.0
