@@ -1,7 +1,7 @@
 # RESUME — generated state, do not hand-edit
 
 `ops/resume.sh` wrote this from the live tree. Regenerate rather than trust it.
-Generated 2026-07-26T03:01:08Z · HEAD `5645130` on `main`
+Generated 2026-07-26T03:01:35Z · HEAD `e7978c6` on `main`
 
 ## Read this first
 
@@ -13,15 +13,15 @@ Do not write a design document for anything below. Retrieve it, then extend it.
 
 ## Contract status
 ```
-contract 2.0.0 — 5645130
-    ok    C1-manifest-verifies   18 files verify
-   FAIL   C2-manifest-complete   18 absent, e.g. AXIOMS.md CITATION.cff LICENSE 
+contract 2.0.0 — e7978c6
+    ok    C1-manifest-verifies   24 files verify
+   FAIL   C2-manifest-complete   25 absent, e.g. AXIOMS.md CITATION.cff CONTRACT.md 
     ok    C3-receipt-per-commit  attested from the first receipt onward (1 older commits predate Candor)
-    ok    C4-receipt-schema      0 receipts conform
-    ok    C5-proofs-immutable    every archived manifest keeps its .ots
+    ok    C4-receipt-schema      1 receipts conform
+   FAIL   C5-proofs-immutable    proofless archives: 20260726T030132Z-MANIFEST.sha256
     ok    C6-copyright           line present; affiliation clean
 
-CONTRACT VIOLATED — 1 of 6 checks failing
+CONTRACT VIOLATED — 2 of 6 checks failing
 ```
 
 ## Declared version
@@ -34,12 +34,14 @@ CONTRACT VIOLATED — 1 of 6 checks failing
 
 ## Attestation chain
 
-- receipts: 0 (0 stamped)
-- newest: 
-- archived manifests: 0
+- receipts: 1 (1 stamped)
+- newest: 20260726T030130Z-PUSH.json
+- archived manifests: 1
 
 ## Last five commits
 ```
+e7978c6 2026-07-26 attest: Candor receipt + reseal [fcbdffa]
+fcbdffa 2026-07-26 contract: executable rules, one-command resume, merged gate and seal
 5645130 2026-07-26 seed: QEDLER v0.1 — thesis, axioms, status register, predictions, posters
 ```
 
