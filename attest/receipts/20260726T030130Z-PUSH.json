@@ -1,0 +1,18 @@
+{
+    "_type": "https://in-toto.io/Statement/v1",
+    "predicateType": "https://project-ilm.org/attestations/candor/v1",
+    "subject": [
+        {
+            "name": "project-ilm/qedler.git",
+            "digest": {
+                "gitCommit": "fcbdffa6df696a91d9d92959221c9e8248c07a0c"
+            }
+        }
+    ],
+    "predicate": {
+        "action": "PUSH",
+        "reason": "fix",
+        "utc": "20260726T030130Z",
+        "host": "ilm01-lin"
+    }
+}
